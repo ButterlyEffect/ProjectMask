@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Reel reference frames are from a third-party Instagram source (@xenaspectrale).
+# Kept locally for art direction; not redistributed via this public repo.
+refs/*.jpg
+refs/*.jpeg
+refs/*.png
+
+# Godot 4 (project not yet created; defaults ready for when it is)
+game/.godot/
+game/.import/
+game/export.cfg
+game/export_presets.cfg
+*.translation
